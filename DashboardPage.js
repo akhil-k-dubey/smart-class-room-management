@@ -46,8 +46,9 @@ import {
   PlayArrow,
   CheckCircle,
   Clock,
+  School,
 } from '@mui/icons-material';
-import { LineChart, Line, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip as ChartTooltip, ResponsiveContainer, Legend } from 'recharts';
+import { LineChart, Line, BarChart as RechartsBarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip as ChartTooltip, ResponsiveContainer, Legend } from 'recharts';
 import './DashboardPage.css';
 
 const DashboardPage = () => {
@@ -304,7 +305,7 @@ const DashboardPage = () => {
                   <Typography className="section-title">Student Performance by Subject</Typography>
                 </Box>
                 <ResponsiveContainer width="100%" height={300}>
-                  <BarChart data={performanceData}>
+                  <RechartsBarChart data={performanceData}>
                     <CartesianGrid strokeDasharray="3 3" stroke="#f0f0f0" />
                     <XAxis dataKey="subject" stroke="#999" />
                     <YAxis stroke="#999" />
@@ -326,7 +327,7 @@ const DashboardPage = () => {
                         <stop offset="100%" stopColor="#00b4d8" />
                       </linearGradient>
                     </defs>
-                  </BarChart>
+                  </RechartsBarChart>
                 </ResponsiveContainer>
               </Card>
             </Grid>
