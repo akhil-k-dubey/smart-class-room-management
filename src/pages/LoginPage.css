@@ -1,0 +1,140 @@
+.login-page-container {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+.background-decoration {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.gradient-blob {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.3;
+  filter: blur(40px);
+}
+
+.blob-1 {
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  top: -100px;
+  left: -100px;
+}
+
+.blob-2 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  bottom: 50px;
+  right: 10%;
+}
+
+.blob-3 {
+  width: 350px;
+  height: 350px;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  bottom: -150px;
+  left: 30%;
+}
+
+.left-section {
+  z-index: 1;
+  color: white;
+}
+
+.feature-container {
+  padding: 20px;
+}
+
+.feature-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.feature-icon {
+  font-size: 60px;
+  color: #0066cc;
+  margin-bottom: 10px;
+}
+
+.feature-title {
+  font-weight: 700;
+  color: white !important;
+  margin-bottom: 10px;
+}
+
+.feature-subtitle {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.feature-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.feature-icon-box {
+  font-size: 32px;
+  min-width: 40px;
+}
+
+.feature-item-title {
+  font-weight: 600;
+  color: white !important;
+  margin-bottom: 5px;
+}
+
+.feature-item-desc {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 14px;
+}
+
+.auth-card {
+  background: white !important;
+  border-radius: 20px !important;
+  z-index: 1;
+  position: relative;
+}
+
+.auth-header {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.auth-header-icon {
+  font-size: 48px !important;
+  color: #0066cc;
+  margin-bottom: 10px;
+}
+
+.auth-title {
+  font-weight: 700 !important;
+  color: #001a4d !important;
+  margin-bottom: 5px;
+}
+
+.auth-subtitle {
+  color: #666 !important;
+}
+
+@media (max-width: 960px) {
+  .left-section {
+    display: none;
+  }
+}
